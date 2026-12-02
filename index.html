@@ -44,7 +44,7 @@ h2{font-size:29px;margin:12px 0}
 .hero h1{font-size:31px;margin:10px 0 8px}
 .vsl{position:relative;aspect-ratio:9/16;max-height:78vh;margin:16px auto 14px;border-radius:20px;overflow:hidden;border:2px solid var(--tx);background:#1B1626;box-shadow:0 14px 34px rgba(27,22,38,.18)}
 .vsl video{width:100%;height:100%;object-fit:cover;display:block;background:#1B1626}
-.vsl .poster{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#FBF6EF;padding:26px;background:linear-gradient(160deg,#2A2238,#1B1626 60%);cursor:pointer}
+.vsl .poster{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#FBF6EF;padding:26px;background:linear-gradient(180deg,rgba(27,22,38,.25),rgba(27,22,38,.75)),url(assets/vsl-poster.jpg) center/cover;cursor:pointer}
 .vsl .poster .pl{width:84px;height:84px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(255,79,59,.25);animation:pu 1.6s ease-in-out infinite}
 @keyframes pu{50%{box-shadow:0 0 0 18px rgba(255,79,59,.08)}}
 .vsl .poster h3{font-size:24px;margin:22px 0 6px}.vsl .poster p{color:#C9C1D6;font-size:14px}
@@ -92,8 +92,8 @@ footer{padding:30px 0 90px;font-size:12px;color:var(--dim);text-align:center}
   <h1>Faça de 2027 o ano da sua <em>nova carreira</em>: gravar vídeos para marcas</h1>
   <p class="lead">Marcas pagam pessoas comuns para mostrar produtos em vídeo. Começar nunca foi tão fácil: de casa, com o celular, sem seguidores e sem mostrar o rosto. Dê o play.</p>
   <div class="vsl" id="vsl">
-    <video id="vid" playsinline preload="metadata" hidden><source src="assets/vsl.mp4" type="video/mp4"></video>
-    <div class="poster" id="poster"><div class="pl"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div><h3>Por que as marcas pagam por vídeos UGC</h3><p>1 min e 30 s · ative o som</p></div>
+    <video id="vid" playsinline preload="metadata" poster="assets/vsl-poster.jpg" hidden><source src="assets/vsl.mp4" type="video/mp4"></video>
+    <div class="poster" id="poster"><div class="pl"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div><h3>Por que as marcas pagam por vídeos UGC</h3><p>1 min e 18 s · ative o som</p></div>
   </div>
   <a class="btn" data-cta href="#">Quero meu Kit por R$ 19,90</a>
   <div class="trust"><span>✓ +400 pessoas já ajudadas</span><span>✓ PDF no seu e-mail</span><span>✓ Suporte no WhatsApp</span><span>✓ Pagamento pela Cakto</span></div>
