@@ -145,7 +145,7 @@ footer{padding:30px 0 90px;font-size:12px;color:var(--dim);text-align:center}
   <h2>Perguntas <em>frequentes</em></h2>
   <details><summary>Preciso aparecer nos vídeos?</summary><p>Não. O guia mostra 5 formatos sem rosto: só mãos, produto e voz.</p></details>
   <details><summary>Preciso comprar equipamento?</summary><p>Não. Celular que grava em 1080p e a luz da janela resolvem. O guia mostra como configurar.</p></details>
-  <details><summary>Como recebo o guia?</summary><p>Em PDF, pelo WhatsApp que você informar na compra, em até 1 hora. Funciona no celular e dá para imprimir.</p></details>
+  <details><summary>Como recebo o guia?</summary><p>Em PDF, no e-mail que você informar na compra, logo depois do pagamento. Se não achar, olhe o spam ou chame o suporte no WhatsApp. Funciona no celular e dá para imprimir.</p></details>
   <details><summary>Vocês garantem que eu vou fechar com marcas?</summary><p>Não. Ninguém honesto garante. O guia te dá o portfólio, a lista de onde procurar, as mensagens e o plano de 21 dias. O resultado depende de você colocar em prática.</p></details>
   <details><summary>E se eu travar?</summary><p>Tem suporte pelo WhatsApp (88) 99791-0423 para tirar dúvidas sobre o guia.</p></details>
   <div class="honest">⚠️ <b>Combinado honesto:</b> isto é um guia, não uma vaga nem agência. Não há garantia de contratação nem de renda. Valores citados são faixas divulgadas pelas plataformas, com a fonte.</div>
@@ -258,7 +258,7 @@ footer{padding:30px 0 90px;font-size:12px;color:var(--dim);text-align:center}
       '<div class="cover"><img src="assets/paginas/p001.jpg" alt="Capa do guia"><img src="assets/paginas/p018.jpg" alt="Roteiros do portfólio"><img src="assets/paginas/p024.jpg" alt="Plataformas"></div>'+
       '<p style="font-size:15px"><b>Kit UGC Creator 2027:</b> guia de 40 páginas, do primeiro vídeo à primeira proposta, com plano de 21 dias e suporte no WhatsApp.</p>'+
       (ext.length?'<div class="extras"><b>Você quis incluir:</b><br>'+ext.join('<br>')+'<br><span class="small">É só marcar no pagamento.</span></div>':'')+
-      '<div class="price"><b>R$ 19,90</b><small>pagamento único · Pix ou cartão · guia no WhatsApp em até 1 hora</small></div>'+
+      '<div class="price"><b>R$ 19,90</b><small>pagamento único · Pix ou cartão · guia no seu e-mail logo após o pagamento</small></div>'+
       '<a class="btn" id="cta" href="#">Quero meu Kit agora →</a><p class="small center" style="margin-top:10px">Sem garantia de contratação ou renda: é um guia prático com suporte.</p></div>';
     var url=CHECKOUT?CHECKOUT+(CHECKOUT.indexOf('?')<0?'?':'&')+location.search.replace(/^\?/,''):'#';
     ['cta','cta2'].forEach(function(id){var a=document.getElementById(id);a.href=url;a.onclick=function(){fb('track','InitiateCheckout',{value:19.90,currency:'BRL',content_name:'Kit UGC Creator'});sendLead('checkout')}});
